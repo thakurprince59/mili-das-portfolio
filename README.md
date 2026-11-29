@@ -2,6 +2,9 @@
 
 A responsive academic and teaching portfolio for Mili Das, a final-year B.A. B.Ed. Geography honours student and aspiring educator at the Regional Institute of Education, Bhubaneswar.
 
+**Live website:** <https://mili-das-portfolio.vercel.app/>  
+**GitHub repository:** <https://github.com/thakurprince59/mili-das-portfolio>
+
 ## Features
 
 - Personal photographs supplied by Mili, with optimized display sizes and lazy loading for the secondary image.
