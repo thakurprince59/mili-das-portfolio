@@ -433,6 +433,13 @@ export function Vision() {
               <ArrowUpRight size={16} aria-hidden="true" />
             </div>
           ))}
+          <blockquote className="vision-statement">
+            <span>My vision</span>
+            <p>
+              My vision is to become an educator who inspires curiosity, encourages critical thinking,
+              and makes learning meaningful for every student.
+            </p>
+          </blockquote>
         </div>
       </div>
     </Reveal>

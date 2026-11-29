@@ -1452,6 +1452,29 @@ a:focus-visible {
   transform: translate(2px, -2px);
 }
 
+.vision-statement {
+  margin: 23px 0 0;
+  padding: 14px 18px;
+  border-left: 1px solid var(--gold);
+  background: rgb(248 246 240 / 5%);
+}
+
+.vision-statement > span {
+  color: #d6bd8b;
+  font-size: 8px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.vision-statement p {
+  margin: 8px 0 0;
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-size: clamp(14px, 1.6vw, 18px);
+  font-style: italic;
+  line-height: 1.7;
+}
+
 .contact-section {
   padding-block: 77px 83px;
   background: #f4f1e9;
