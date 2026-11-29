@@ -47,13 +47,13 @@ Vite writes the ready-to-deploy website to `dist/`. `npm run build` first perfor
 
 ## Vercel deployment
 
-Import the Git repository into a Vercel project or run `vercel` from the project directory. Project settings are also provided in `vercel.json`:
+The public GitHub repository is connected to the Vercel project. Pushes to `main` trigger production deployments. Project settings are also provided in `vercel.json`:
 
 - Framework preset: Vite
 - Build command: `npm run build`
 - Output directory: `dist`
 
-Connect the Vercel project to the `main` branch in its project settings to enable automatic deployments on push. The final project domain is assigned by Vercel and must be confirmed in the Vercel dashboard.
+The live site is available at [mili-das-portfolio.vercel.app](https://mili-das-portfolio.vercel.app/).
 
 ## Tech stack
 
